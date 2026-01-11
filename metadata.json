@@ -1,0 +1,7 @@
+{
+  "name": "PinStudio AI",
+  "description": "A powerful Canva-like design platform for social media and Pinterest pins, featuring Gemini-powered image generation, editing, and analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
